@@ -1,10 +1,10 @@
 # Phishing Infrastructure Investigation CTF
 
-A self-contained OSINT and network security CTF. Participants investigate a
+An OSINT and network security CTF. Participants investigate a
 look-alike domain used against the fictional company Quillmarsh Logistics.
 
-All domains use the reserved `.test` TLD, and the lab runs on an isolated,
-internal Docker network with no internet access and no ports published to the host.
+All domains use the reserved `.test` TLD, and the lab runs on an
+internal Docker network.
 
 ## Requirements
 - Docker Desktop (with Docker Compose)
@@ -26,5 +26,5 @@ docker compose down
 ## Repository layout
 - `challenge/` - files given to participants
 - `infra/` - Docker lab (analyst workstation and target server)
-- `solution/` - answer key (do not give to participants)
+- `solution/` - answer key (a reference solution)
 - `docs/` - supporting material
