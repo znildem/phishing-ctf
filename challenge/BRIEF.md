@@ -49,16 +49,13 @@ A domain is just a name. Somewhere, a real machine sits behind it.
 ### Mission 3: Search the server
 You have found the attacker's machine. Find out what it is running.
 
-> **Clue:** The front door looks boring on purpose. Attackers rarely leave the
-> interesting things where everyone looks first. Knock on **every** door, not just the
-> common ones, and remember that developers sometimes leave notes browsers don't display.
+> **Clue:** Attackers rarely leave the interesting things where everyone looks first.
+> Remember that developers sometimes leave notes browsers don't display.
 
 ### Mission 4: Follow the breadcrumbs
-The attacker's service talks, if you ask the right questions.
 
 > **Clue:** Read every response carefully. Each answer points to the next question.
-> When the server offers to send you something, make sure you are **listening before it
-> starts talking**.
+> When the server offers to send you something, make sure you are **listening**.
 
 ### Mission 5: Put the pieces together
 The evidence arrives broken into pieces, shuffled, and mixed with junk.
@@ -67,9 +64,7 @@ The evidence arrives broken into pieces, shuffled, and mixed with junk.
 > *different* between the packets, not just what is inside them. And be careful:
 > not everything small is noise.
 
-## What to submit
-
-Record these as you go:
+## What to find
 
 - [ ] The look-alike domain, and the technique used to make it look real
 - [ ] The IP address of the attacker's server, and the date the domain first appeared
